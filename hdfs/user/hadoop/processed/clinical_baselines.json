@@ -1,0 +1,440 @@
+{
+    "Breast Cancer": {
+        "baselines": {
+            "Benign": {
+                "Radius Mean": {
+                    "mean": 12.14652380952381,
+                    "std": 1.7805116461410397,
+                    "min": 6.981,
+                    "max": 17.85,
+                    "unit": "mm"
+                },
+                "Texture Mean": {
+                    "mean": 17.914761904761903,
+                    "std": 3.9951245936759103,
+                    "min": 9.71,
+                    "max": 33.81,
+                    "unit": "gray"
+                },
+                "Perim. Mean": {
+                    "mean": 78.07540616246499,
+                    "std": 11.807437580108743,
+                    "min": 43.79,
+                    "max": 114.6,
+                    "unit": "mm"
+                },
+                "Area Mean": {
+                    "mean": 462.7901960784314,
+                    "std": 134.2871181470596,
+                    "min": 143.5,
+                    "max": 992.1,
+                    "unit": "mm\u00b2"
+                },
+                "Smooth. Mean": {
+                    "mean": 0.09247764705882353,
+                    "std": 0.013446077330274126,
+                    "min": 0.05263,
+                    "max": 0.1634,
+                    "unit": "ratio"
+                }
+            },
+            "Malignant": {
+                "Radius Mean": {
+                    "mean": 17.462830188679245,
+                    "std": 3.203971100779363,
+                    "min": 10.95,
+                    "max": 28.11,
+                    "unit": "mm"
+                },
+                "Texture Mean": {
+                    "mean": 21.60490566037736,
+                    "std": 3.779469920776342,
+                    "min": 10.38,
+                    "max": 39.28,
+                    "unit": "gray"
+                },
+                "Perim. Mean": {
+                    "mean": 115.36537735849056,
+                    "std": 21.854653291073717,
+                    "min": 71.9,
+                    "max": 188.5,
+                    "unit": "mm"
+                },
+                "Area Mean": {
+                    "mean": 978.3764150943396,
+                    "std": 367.93797760667036,
+                    "min": 361.6,
+                    "max": 2501.0,
+                    "unit": "mm\u00b2"
+                },
+                "Smooth. Mean": {
+                    "mean": 0.10289849056603774,
+                    "std": 0.012608235501058319,
+                    "min": 0.07371,
+                    "max": 0.1447,
+                    "unit": "ratio"
+                }
+            }
+        },
+        "features": [
+            [
+                "radius1",
+                "Radius Mean",
+                "mm"
+            ],
+            [
+                "texture1",
+                "Texture Mean",
+                "gray"
+            ],
+            [
+                "perimeter1",
+                "Perim. Mean",
+                "mm"
+            ],
+            [
+                "area1",
+                "Area Mean",
+                "mm\u00b2"
+            ],
+            [
+                "smoothness1",
+                "Smooth. Mean",
+                "ratio"
+            ]
+        ]
+    },
+    "Cervical Cancer": {
+        "baselines": {
+            "Low Risk": {
+                "Patient Age": {
+                    "mean": 26.696139476961395,
+                    "std": 8.46231620489298,
+                    "min": 13.0,
+                    "max": 84.0,
+                    "unit": "yrs"
+                },
+                "Partners": {
+                    "mean": 2.528257915030175,
+                    "std": 1.6652072211776214,
+                    "min": 1.0,
+                    "max": 28.0,
+                    "unit": "count"
+                },
+                "Pregnancies": {
+                    "mean": 2.2596544131576413,
+                    "std": 1.4091711405691265,
+                    "min": 0.0,
+                    "max": 11.0,
+                    "unit": "count"
+                },
+                "Smoking Yrs": {
+                    "mean": 1.1544636085641713,
+                    "std": 3.863615363877483,
+                    "min": 0.0,
+                    "max": 37.0,
+                    "unit": "yrs"
+                }
+            },
+            "High Risk": {
+                "Patient Age": {
+                    "mean": 28.636363636363637,
+                    "std": 8.884784405903945,
+                    "min": 16.0,
+                    "max": 52.0,
+                    "unit": "yrs"
+                },
+                "Partners": {
+                    "mean": 2.5186844405594404,
+                    "std": 1.2728035783258353,
+                    "min": 1.0,
+                    "max": 6.0,
+                    "unit": "count"
+                },
+                "Pregnancies": {
+                    "mean": 2.5077986851054184,
+                    "std": 1.2349033900999304,
+                    "min": 0.0,
+                    "max": 6.0,
+                    "unit": "count"
+                },
+                "Smoking Yrs": {
+                    "mean": 2.17248535130156,
+                    "std": 6.216033401745678,
+                    "min": 0.0,
+                    "max": 34.0,
+                    "unit": "yrs"
+                }
+            }
+        },
+        "features": [
+            [
+                "Age",
+                "Patient Age",
+                "yrs"
+            ],
+            [
+                "Number of sexual partners",
+                "Partners",
+                "count"
+            ],
+            [
+                "Num of pregnancies",
+                "Pregnancies",
+                "count"
+            ],
+            [
+                "Smokes (years)",
+                "Smoking Yrs",
+                "yrs"
+            ]
+        ]
+    },
+    "Lung Cancer": {
+        "baselines": {
+            "Type 1": {
+                "Lung Var A": {
+                    "mean": 0.0,
+                    "std": 0.0,
+                    "min": 0.0,
+                    "max": 0.0,
+                    "unit": "idx"
+                },
+                "Lung Var B": {
+                    "mean": 2.7777777777777777,
+                    "std": 0.4409585518440984,
+                    "min": 2.0,
+                    "max": 3.0,
+                    "unit": "idx"
+                },
+                "Lung Var C": {
+                    "mean": 2.111111111111111,
+                    "std": 1.0540925533894598,
+                    "min": 0.0,
+                    "max": 3.0,
+                    "unit": "idx"
+                },
+                "Lung Var D": {
+                    "mean": 1.376984126984127,
+                    "std": 0.484159509706256,
+                    "min": 1.0,
+                    "max": 2.0,
+                    "unit": "idx"
+                },
+                "Lung Var E": {
+                    "mean": 0.2222222222222222,
+                    "std": 0.44095855184409843,
+                    "min": 0.0,
+                    "max": 1.0,
+                    "unit": "idx"
+                }
+            },
+            "Type 2": {
+                "Lung Var A": {
+                    "mean": 0.07692307692307693,
+                    "std": 0.2773500981126145,
+                    "min": 0.0,
+                    "max": 1.0,
+                    "unit": "idx"
+                },
+                "Lung Var B": {
+                    "mean": 2.230769230769231,
+                    "std": 0.5991446895152781,
+                    "min": 1.0,
+                    "max": 3.0,
+                    "unit": "idx"
+                },
+                "Lung Var C": {
+                    "mean": 1.6153846153846154,
+                    "std": 1.1208970766356101,
+                    "min": 0.0,
+                    "max": 3.0,
+                    "unit": "idx"
+                },
+                "Lung Var D": {
+                    "mean": 1.3983516483516483,
+                    "std": 0.6055381724413591,
+                    "min": 0.0,
+                    "max": 2.0,
+                    "unit": "idx"
+                },
+                "Lung Var E": {
+                    "mean": 0.3076923076923077,
+                    "std": 0.4803844614152614,
+                    "min": 0.0,
+                    "max": 1.0,
+                    "unit": "idx"
+                }
+            },
+            "Type 3": {
+                "Lung Var A": {
+                    "mean": 0.0,
+                    "std": 0.0,
+                    "min": 0.0,
+                    "max": 0.0,
+                    "unit": "idx"
+                },
+                "Lung Var B": {
+                    "mean": 2.2,
+                    "std": 0.42163702135578396,
+                    "min": 2.0,
+                    "max": 3.0,
+                    "unit": "idx"
+                },
+                "Lung Var C": {
+                    "mean": 2.5,
+                    "std": 0.7071067811865475,
+                    "min": 1.0,
+                    "max": 3.0,
+                    "unit": "idx"
+                },
+                "Lung Var D": {
+                    "mean": 1.4,
+                    "std": 0.5163977794943222,
+                    "min": 1.0,
+                    "max": 2.0,
+                    "unit": "idx"
+                },
+                "Lung Var E": {
+                    "mean": 0.3,
+                    "std": 0.48304589153964794,
+                    "min": 0.0,
+                    "max": 1.0,
+                    "unit": "idx"
+                }
+            }
+        },
+        "features": [
+            [
+                "Attribute1",
+                "Lung Var A",
+                "idx"
+            ],
+            [
+                "Attribute2",
+                "Lung Var B",
+                "idx"
+            ],
+            [
+                "Attribute3",
+                "Lung Var C",
+                "idx"
+            ],
+            [
+                "Attribute4",
+                "Lung Var D",
+                "idx"
+            ],
+            [
+                "Attribute5",
+                "Lung Var E",
+                "idx"
+            ]
+        ]
+    },
+    "Chronic Kidney Disease": {
+        "baselines": {
+            "Positive": {
+                "Patient Age": {
+                    "mean": 54.44346803069054,
+                    "std": 17.11577646535002,
+                    "min": 2.0,
+                    "max": 90.0,
+                    "unit": "yrs"
+                },
+                "Blood Pressure": {
+                    "mean": 79.49876288659793,
+                    "std": 14.937871986637141,
+                    "min": 50.0,
+                    "max": 180.0,
+                    "unit": "mmHg"
+                },
+                "Blood Glucose": {
+                    "mean": 171.25755056179776,
+                    "std": 85.33563868321586,
+                    "min": 22.0,
+                    "max": 490.0,
+                    "unit": "mgs/dl"
+                },
+                "Blood Urea": {
+                    "mean": 71.61093753280839,
+                    "std": 57.13441145871096,
+                    "min": 1.5,
+                    "max": 391.0,
+                    "unit": "mgs/dl"
+                },
+                "Serum Creatinine": {
+                    "mean": 4.350477806788512,
+                    "std": 6.786825153051209,
+                    "min": 0.5,
+                    "max": 76.0,
+                    "unit": "mgs/dl"
+                }
+            },
+            "Negative": {
+                "Patient Age": {
+                    "mean": 46.54988917306053,
+                    "std": 15.583873676609798,
+                    "min": 12.0,
+                    "max": 80.0,
+                    "unit": "yrs"
+                },
+                "Blood Pressure": {
+                    "mean": 71.41958762886598,
+                    "std": 8.506378749059898,
+                    "min": 60.0,
+                    "max": 80.0,
+                    "unit": "mmHg"
+                },
+                "Blood Glucose": {
+                    "mean": 109.33479400749064,
+                    "std": 19.83933534865906,
+                    "min": 70.0,
+                    "max": 148.0365168539326,
+                    "unit": "mgs/dl"
+                },
+                "Blood Urea": {
+                    "mean": 33.78369553805774,
+                    "std": 12.21797787061757,
+                    "min": 10.0,
+                    "max": 57.425721784776904,
+                    "unit": "mgs/dl"
+                },
+                "Serum Creatinine": {
+                    "mean": 0.9424151436031332,
+                    "std": 0.46945586052886473,
+                    "min": 0.4,
+                    "max": 3.072454308093995,
+                    "unit": "mgs/dl"
+                }
+            }
+        },
+        "features": [
+            [
+                "age",
+                "Patient Age",
+                "yrs"
+            ],
+            [
+                "bp",
+                "Blood Pressure",
+                "mmHg"
+            ],
+            [
+                "bgr",
+                "Blood Glucose",
+                "mgs/dl"
+            ],
+            [
+                "bu",
+                "Blood Urea",
+                "mgs/dl"
+            ],
+            [
+                "sc",
+                "Serum Creatinine",
+                "mgs/dl"
+            ]
+        ]
+    }
+}

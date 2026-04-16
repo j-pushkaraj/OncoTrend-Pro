@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OncoTrend Pro | Clinical Analytics</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        .radar-container {
+            width: 100%;
+            height: 400px;
+            margin-top: 2rem;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 1rem;
+            padding: 1rem;
+            box-sizing: border-box;
+        }
+        .insight-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 1rem;
+            border-radius: 0.75rem;
+            margin-bottom: 0.5rem;
+            font-size: 0.85rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .z-tag {
+            background: rgba(56, 189, 248, 0.2);
+            color: #38bdf8;
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            font-family: monospace;
+            font-weight: 700;
+        }
+        select {
+            width: 100%;
+            background: rgba(15, 23, 42, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 0.75rem;
+            padding: 1rem;
+            color: white;
+            font-weight: 600;
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='white'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 1rem center;
+            background-size: 1.2rem;
+        }
+        .diagnosis-strip {
+            padding: 1rem;
+            border-radius: 0.75rem;
+            text-align: center;
+            font-weight: 800;
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div style="display: flex; align-items: center; justify-content: center; gap: 1rem; margin-bottom: 0.5rem;">
+                <i class="fa-solid fa-dna" style="color: #38bdf8; font-size: 2.5rem;"></i>
+                <h1>OncoTrend Pro</h1>
+            </div>
+            <p class="subtitle">Statistical Radar & Z-Score Clinical Profiling System</p>
+        </header>
+
+        <div class="card" style="margin-bottom: 2rem;">
+            <label style="color: #38bdf8; font-weight: 700; margin-bottom: 0.5rem; display: block;">DIAGNOSTIC DOMAIN</label>
+            <select id="domainSelector">
+                {% for domain in domains %}
+                <option value="{{ domain }}">{{ domain }} Analysis</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <main class="grid">
+            <section class="card">
+                <h2><i class="fa-solid fa-clipboard-check"></i> Clinical Values</h2>
+                <form id="analyticsForm">
+                    <div id="dynamicInputs"></div>
+                    <button type="submit" id="submitBtn">Generate Clinical Profile</button>
+                </form>
+            </section>
+
+            <section class="card result-section" id="resultCard" style="display: none;">
+                <div id="diagnosisDisplay" class="diagnosis-strip"></div>
+                
+                <h3>Patient Radar Profile</h3>
+                <div class="radar-container">
+                    <canvas id="radarChart"></canvas>
+                </div>
+
+                <h3 style="margin-top: 2rem;">Z-Score Interpretations</h3>
+                <div id="insightsContainer"></div>
+            </section>
+        </main>
+    </div>
+
+    <script>
+        const domainSelector = document.getElementById('domainSelector');
+        const dynamicInputs = document.getElementById('dynamicInputs');
+        const resultCard = document.getElementById('resultCard');
+        let currentChart = null;
+
+        async function initForm() {
+            const domain = domainSelector.value;
+            const res = await fetch(`/get_meta?domain=${encodeURIComponent(domain)}`);
+            const data = await res.json();
+            
+            dynamicInputs.innerHTML = data.features.map(f => {
+                const meta = data.metadata[f[1]];
+                const rangeLabel = meta.min.toFixed(2) + " - " + meta.max.toFixed(2);
+                return `
+                    <div class="input-group">
+                        <div style="display: flex; justify-content: space-between; align-items: baseline;">
+                            <label>${f[1]} <span style="font-size: 0.7rem; color: #38bdf8;">(${meta.unit || ''})</span></label>
+                            <span style="font-size: 0.65rem; color: #94a3b8;">Range: ${rangeLabel}</span>
+                        </div>
+                        <input type="number" name="${f[1]}" step="any" placeholder="Norm: ${meta.min.toFixed(1)}..." required>
+                    </div>
+                `;
+            }).join('');
+            resultCard.style.display = 'none';
+        }
+
+        domainSelector.addEventListener('change', initForm);
+        window.addEventListener('DOMContentLoaded', initForm);
+
+        document.getElementById('analyticsForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const btn = document.getElementById('submitBtn');
+            btn.disabled = true;
+            btn.textContent = 'Analyzing Baselines...';
+
+            const inputs = {};
+            new FormData(e.target).forEach((v, k) => inputs[k] = v);
+
+            const res = await fetch('/analyze', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ domain: domainSelector.value, inputs })
+            });
+            const data = await res.json();
+
+            btn.disabled = false;
+            btn.textContent = 'Generate Clinical Profile';
+            resultCard.style.display = 'block';
+
+            // Update UI
+            const diagDisp = document.getElementById('diagnosisDisplay');
+            diagDisp.textContent = data.diagnosis;
+            diagDisp.style.color = data.color;
+            diagDisp.style.background = data.color + '15';
+            diagDisp.style.border = `1px solid ${data.color}33`;
+
+            const insights = document.getElementById('insightsContainer');
+            insights.innerHTML = data.interpretations.map(ins => {
+                let detail = "Within typical range";
+                if (ins.z_score >= 2.5) detail = "Highly atypical for norm";
+                else if (ins.z_score >= 1.0) detail = "Outside normal variance";
+
+                return `
+                    <div class="insight-card">
+                        <div style="display: flex; flex-direction: column;">
+                            <span>${ins.feature} aligns with <strong>${ins.closest}</strong></span>
+                            <span style="font-size: 0.7rem; color: #94a3b8; margin-top: 2px;">${detail}</span>
+                        </div>
+                        <span class="z-tag">σ-dev: ${ins.z_score}</span>
+                    </div>
+                `;
+            }).join('');
+
+            // Render Radar Chart
+            if (currentChart) currentChart.destroy();
+            
+            const ctx = document.getElementById('radarChart').getContext('2d');
+            const datasets = [{
+                label: 'Patient Data',
+                data: data.radar.patient,
+                borderColor: data.color,
+                backgroundColor: data.color + '33',
+                pointBackgroundColor: data.color,
+                borderWidth: 3
+            }];
+
+            Object.entries(data.radar.baselines).forEach(([label, vals], idx) => {
+                const colors = ['#ffffff66', '#38bdf866', '#ffa64d66'];
+                datasets.push({
+                    label: `${label} Baseline`,
+                    data: vals,
+                    borderColor: colors[idx % colors.length],
+                    borderDash: [5, 5],
+                    borderWidth: 1,
+                    pointRadius: 0
+                });
+            });
+
+            currentChart = new Chart(ctx, {
+                type: 'radar',
+                data: { labels: data.radar.labels, datasets },
+                options: {
+                    scales: {
+                        r: {
+                            angleLines: { color: 'rgba(255,255,255,0.1)' },
+                            grid: { color: 'rgba(255,255,255,0.1)' },
+                            pointLabels: { color: '#94a3b8', font: { size: 10 } },
+                            ticks: { display: false }
+                        }
+                    },
+                    plugins: { legend: { labels: { color: '#f1f5f9', font: { size: 10 } } } },
+                    maintainAspectRatio: false
+                }
+            });
+
+            resultCard.scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>

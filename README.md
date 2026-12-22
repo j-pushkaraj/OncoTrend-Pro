@@ -89,14 +89,14 @@ flowchart LR
 
     BC & CC & LC & CKD --> Clean
     Clean --> Spark
-    Spark -.->|"On JVM Fallback"| Fallback
+    Spark -.->|On JVM Fallback| Fallback
     Spark --> JSON
     Fallback --> JSON
     JSON --> Meta
     JSON --> Analyze
-    Meta -->|"Dynamic Units & Ranges"| UI
-    UI -->|"Patient Biomarkers"| Analyze
-    Analyze -->|"Diagnosis, Radar & σ-dev"| UI
+    Meta -->|Dynamic Units and Ranges| UI
+    UI -->|Patient Biomarkers| Analyze
+    Analyze -->|Diagnosis, Radar and σ-dev| UI
 
     style RawLayer fill:#fff1f2,stroke:#881337,stroke-width:2px,color:#4c0519
     style Engine fill:#fff7ed,stroke:#f97316,stroke-width:2px,color:#7c2d12

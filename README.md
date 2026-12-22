@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:881337,50:e11d48,100:f97316&height=210&section=header&text=OncoTrend%20Pro&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=PySpark%20%26%20HDFS%20Clinical%20Statistical%20Footprinting%20Platform&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="OncoTrend-Pro Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:881337,50:e11d48,100:f97316&height=210&section=header&text=OncoTrend%20Pro&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=PySpark%20and%20HDFS%20Clinical%20Statistical%20Footprinting%20Platform&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="OncoTrend-Pro Banner" />
 
   <br />
 

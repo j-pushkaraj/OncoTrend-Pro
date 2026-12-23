@@ -1,24 +1,28 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:090a0f,55:111827,100:1e293b&height=175&section=header&text=OncoTrend%20Pro&fontSize=38&fontColor=f8fafc&fontAlignY=42&desc=PySpark%20and%20HDFS%20Clinical%20Statistical%20Footprinting%20Platform&descColor=94a3b8&descAlignY=66&descSize=15&animation=fadeIn" width="100%" alt="OncoTrend-Pro Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:881337,50:e11d48,100:f97316&height=210&section=header&text=OncoTrend%20Pro&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=PySpark%20and%20HDFS%20Clinical%20Statistical%20Footprinting%20Platform&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="OncoTrend-Pro Banner" />
+  <p>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=FB7185&center=true&vCenter=true&width=760&height=34&lines=HDFS-Layered+PySpark+Clinical+Risk+Analytics+Pipeline;Multi-Cancer+Biomarker+Z-Score+Footprinting+Engine;Interactive+Chart.js+Diagnostic+Radar+Visualizations" alt="Animated Highlights" />
+  </p>
+
 
   <br />
 
   <!-- Tech Stack Badges -->
   <p>
-    <img src="https://img.shields.io/badge/Python-3.10%2B-1E293B?logo=python&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Python" />
-    <img src="https://img.shields.io/badge/Apache%20Spark-PySpark%204.0-1E293B?logo=apachespark&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="PySpark" />
-    <img src="https://img.shields.io/badge/Hadoop-HDFS%20Data%20Tiering-1E293B?logo=apachehadoop&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Hadoop HDFS" />
-    <img src="https://img.shields.io/badge/Flask-3.1.3-1E293B?logo=flask&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Flask" />
-    <img src="https://img.shields.io/badge/Pandas-2.3.3-1E293B?logo=pandas&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Pandas" />
-    <img src="https://img.shields.io/badge/Chart.js-Radar%20Profiling-1E293B?logo=chartdotjs&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Chart.js" />
+    <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+    <img src="https://img.shields.io/badge/Apache%20Spark-PySpark%204.0-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark" />
+    <img src="https://img.shields.io/badge/Hadoop-HDFS%20Data%20Tiering-F97316?style=for-the-badge&logo=apachehadoop&logoColor=white" alt="Hadoop HDFS" />
+    <img src="https://img.shields.io/badge/Flask-3.1.3-881337?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+    <img src="https://img.shields.io/badge/Pandas-2.3.3-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+    <img src="https://img.shields.io/badge/Chart.js-Radar%20Profiling-E11D48?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js" />
   </p>
 
   <!-- GitHub Dynamic Badges -->
   <p>
-    <img src="https://img.shields.io/github/stars/j-pushkaraj/OncoTrend-Pro?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="GitHub Stars" />
-    <img src="https://img.shields.io/github/forks/j-pushkaraj/OncoTrend-Pro?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="GitHub Forks" />
-    <img src="https://img.shields.io/github/repo-size/j-pushkaraj/OncoTrend-Pro?style=flat-square&labelColor=090A0F&color=1E293B" alt="Repo Size" />
-    <img src="https://img.shields.io/github/last-commit/j-pushkaraj/OncoTrend-Pro?style=flat-square&labelColor=090A0F&color=1E293B" alt="Last Commit" />
+    <img src="https://img.shields.io/github/stars/j-pushkaraj/OncoTrend-Pro?style=for-the-badge&color=881337&logo=github" alt="GitHub Stars" />
+    <img src="https://img.shields.io/github/forks/j-pushkaraj/OncoTrend-Pro?style=for-the-badge&color=e11d48&logo=github" alt="GitHub Forks" />
+    <img src="https://img.shields.io/github/repo-size/j-pushkaraj/OncoTrend-Pro?style=for-the-badge&color=ea580c" alt="Repo Size" />
+    <img src="https://img.shields.io/github/last-commit/j-pushkaraj/OncoTrend-Pro?style=for-the-badge&color=f97316" alt="Last Commit" />
   </p>
 
   <!-- Quick Anchor Nav Bar -->
@@ -34,11 +38,11 @@
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="overview"></a>
-## Overview
+## 🌟 Overview
 
 **OncoTrend Pro** is a Hadoop/Spark-backed **clinical statistical footprinting and diagnostic visualization platform**. Instead of an opaque black-box label, it compares patient biomarker measurements against population baselines computed across **4 UCI clinical datasets** stored in an HDFS-structured data lake, rendering multi-dimensional **Radar Charts** and transparent per-biomarker **Z-Score (`σ-dev`) interpretations**.
 
@@ -46,11 +50,11 @@
 > **Educational & Demonstration Disclaimer:** All reference baselines are derived from public UCI Machine Learning Repository clinical datasets for academic Big Data analytics demonstration only. **This application is not a medical device and must not be used for clinical diagnosis.**
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="features"></a>
-## Key Features
+## ✨ Key Features
 
 | Pillar | Capability | Technical Details |
 | :--- | :--- | :--- |
@@ -62,11 +66,11 @@
 | 💎 **Glassmorphic Dark Clinical UI** | Instant Interpretability | Color-coded diagnostic status strips (`#ff4d4d` high risk / `#4dff88` low risk) paired with human-readable biomarker alignment cards. |
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="architecture"></a>
-## System Architecture
+## 🏗️ System Architecture
 
 ```mermaid
 flowchart LR
@@ -104,34 +108,34 @@ flowchart LR
     UI -->|Patient Biomarkers| Analyze
     Analyze -->|Diagnosis, Radar and σ-dev| UI
 
-    style RawLayer fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
-    style Engine fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
-    style Registry fill:#1e293b,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
-    style WebApp fill:#0b1120,stroke:#38bdf8,stroke-width:1.5px,color:#f8fafc
-    style Spark fill:#171c2b,stroke:#a5b4fc,stroke-width:1.5px,color:#f8fafc
-    style JSON fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
+    style RawLayer fill:#fff1f2,stroke:#881337,stroke-width:2px,color:#4c0519
+    style Engine fill:#fff7ed,stroke:#f97316,stroke-width:2px,color:#7c2d12
+    style Registry fill:#fef2f2,stroke:#e11d48,stroke-width:2px,color:#881337
+    style WebApp fill:#f8fafc,stroke:#334155,stroke-width:2px,color:#0f172a
+    style Spark fill:#ffedd5,stroke:#ea580c,stroke-width:2px,color:#7c2d12
+    style JSON fill:#ffe4e6,stroke:#e11d48,stroke-width:2px,color:#881337
 ```
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="tech-stack"></a>
-## Tech Stack
+## 🛠️ Tech Stack
 
 | Layer | Technology | Purpose |
 | :--- | :--- | :--- |
-| **Big Data Processing** | ![PySpark](https://img.shields.io/badge/PySpark-4.0.2-1E293B?logo=apachespark&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) ![Hadoop](https://img.shields.io/badge/HDFS-Directory%20Tiering-1E293B?logo=apachehadoop&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Distributed cohort grouping (`mean`, `stddev`, `min`, `max`) & raw/processed storage layout |
-| **Data Engineering** | ![Pandas](https://img.shields.io/badge/Pandas-2.3.3-1E293B?logo=pandas&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) ![OpenPyXL](https://img.shields.io/badge/OpenPyXL-3.1.5-1E293B?style=flat-square&labelColor=090A0F) ![UCI](https://img.shields.io/badge/ucimlrepo-UCI%20Datasets-1E293B?style=flat-square&labelColor=090A0F) | CSV ingestion, NaN imputation, label normalization & fallback aggregation |
-| **Web API & Server** | ![Flask](https://img.shields.io/badge/Flask-3.1.3-1E293B?logo=flask&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) ![Python](https://img.shields.io/badge/Python-JSON%20Registry-1E293B?logo=python&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Dynamic domain metadata serving & real-time Z-score diagnostic profiling on port `5001` |
-| **Visualization & UI** | ![Chart.js](https://img.shields.io/badge/Chart.js-Radar%20Chart-1E293B?logo=chartdotjs&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) ![CSS3](https://img.shields.io/badge/CSS3-Glassmorphism-1E293B?logo=css3&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) ![Font Awesome](https://img.shields.io/badge/Font%20Awesome-6.4-1E293B?logo=fontawesome&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Multi-axis radar overlays, dynamic clinical forms & σ-dev interpretation cards |
+| **Big Data Processing** | ![PySpark](https://img.shields.io/badge/PySpark-4.0.2-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![Hadoop](https://img.shields.io/badge/HDFS-Directory%20Tiering-F97316?style=flat-square&logo=apachehadoop&logoColor=white) | Distributed cohort grouping (`mean`, `stddev`, `min`, `max`) & raw/processed storage layout |
+| **Data Engineering** | ![Pandas](https://img.shields.io/badge/Pandas-2.3.3-150458?style=flat-square&logo=pandas&logoColor=white) ![OpenPyXL](https://img.shields.io/badge/OpenPyXL-3.1.5-217346?style=flat-square) ![UCI](https://img.shields.io/badge/ucimlrepo-UCI%20Datasets-E11D48?style=flat-square) | CSV ingestion, NaN imputation, label normalization & fallback aggregation |
+| **Web API & Server** | ![Flask](https://img.shields.io/badge/Flask-3.1.3-881337?style=flat-square&logo=flask&logoColor=white) ![Python](https://img.shields.io/badge/Python-JSON%20Registry-3776AB?style=flat-square&logo=python&logoColor=white) | Dynamic domain metadata serving & real-time Z-score diagnostic profiling on port `5001` |
+| **Visualization & UI** | ![Chart.js](https://img.shields.io/badge/Chart.js-Radar%20Chart-FF6384?style=flat-square&logo=chartdotjs&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-Glassmorphism-1572B6?style=flat-square&logo=css3&logoColor=white) ![Font Awesome](https://img.shields.io/badge/Font%20Awesome-6.4-528DD7?style=flat-square&logo=fontawesome&logoColor=white) | Multi-axis radar overlays, dynamic clinical forms & σ-dev interpretation cards |
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="getting-started"></a>
-## Getting Started
+## 🚀 Getting Started
 
 ### Prerequisites
 - **Python 3.10+**
@@ -165,11 +169,11 @@ python app.py
 Access OncoTrend Pro at **`http://127.0.0.1:5001`**.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="structure"></a>
-## Project Structure
+## 📂 Project Structure
 
 ```text
 OncoTrend-Pro/
@@ -194,11 +198,11 @@ OncoTrend-Pro/
 ```
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="clinical-domains"></a>
-## Clinical Domains, Z-Score Scale & Endpoints
+## 🧬 Clinical Domains, Z-Score Scale & Endpoints
 
 <details>
 <summary><strong>Click to expand Supported Domains, Z-Score Guide & Flask Routes</strong></summary>
@@ -231,18 +235,18 @@ OncoTrend-Pro/
 </details>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
-## Author & Credits
+## 👤 Author & Credits
 
 <div align="center">
   <strong>Pushkaraj Joshi</strong><br />
   <sub>Developed with Sanket Urade & Satyam Mishra • Guided by Prof. Pooja Korde (G.H. Raisoni College of Engineering and Management, Pune)</sub><br /><br />
   <a href="https://github.com/j-pushkaraj">
-    <img src="https://img.shields.io/badge/GitHub-j--pushkaraj-1E293B?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Pushkaraj Joshi GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-j--pushkaraj-e11d48?style=for-the-badge&logo=github&logoColor=white" alt="Pushkaraj Joshi GitHub" />
   </a>
 
   <br /><br />
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/footer.svg" width="100%" alt="OncoTrend-Pro Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:881337,50:e11d48,100:f97316&height=110&section=footer" width="100%" alt="OncoTrend-Pro Footer" />
 </div>
